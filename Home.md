@@ -5,5 +5,5 @@ Welcome to the sqlite3 wiki!
 3. then run sqlite3.exe file and get start !
 4. create database and tables with (create database) command I put in this project
 5. extract csv files into sqlite folder
-6. import csv datas into tables
+6. import csv datas into tables according to import code 
 7. lets go!
